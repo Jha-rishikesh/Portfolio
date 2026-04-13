@@ -13,14 +13,14 @@ const Projects = () => {
     {
       title: 'Expense Tracker',
       description: 'A simple yet effective expense tracking application with a clean and intuitive user interface. Allows users to categorize expenses and view detailed reports.',
-      techStack: ['React', 'Node.js','Express', 'SQLDatabase', 'Tailwind'],
+      techStack: ['React', 'Node.js', 'Express', 'SQLDatabase', 'Tailwind'],
       githubLink: 'https://github.com/Jha-rishikesh/ExpenseTracker',
       liveLink: 'https://expense-tracker-tau-one-38.vercel.app/'
     },
     {
-      title: 'Microsoft Edge Extension',
-      description: 'A published browser extension available on the Edge Add-ons store. Managed publication lifecycle and debugged server-side functionalities.',
-      techStack: ['JavaScript', 'HTML/CSS', 'APIs','Genearative AI','UI/UX Design'],
+      title: 'Dsa-to-Dev Extension',
+      description: 'A browser extension that helps developers to understand their DSA problems into what is actual use of this problem in development.',
+      techStack: ['JavaScript', 'HTML/CSS', 'APIs', 'Genearative AI', 'UI/UX Design'],
       githubLink: 'https://github.com/Jha-rishikesh/Dsa-Dev',
       liveLink: '#'
     }
@@ -29,9 +29,9 @@ const Projects = () => {
   return (
     <section id="projects" className="py-24 bg-slate-900 px-4 border-t border-slate-800">
       <div className="max-w-6xl mx-auto">
-        
+
         {/* Section Heading */}
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
@@ -70,7 +70,7 @@ const Projects = () => {
                   ))}
                 </div>
               </div>
-              
+
               {/* Links */}
               <div className="flex gap-4 mt-auto pt-4 border-t border-slate-700/50">
                 <a href={project.githubLink} target="_blank" rel="noreferrer" className="text-slate-300 hover:text-cyan-400 text-sm font-semibold transition-colors flex items-center gap-1">
