@@ -22,7 +22,7 @@ const Projects = () => {
       description: 'A browser extension that helps developers to understand their DSA problems into what is actual use of this problem in development.',
       techStack: ['JavaScript', 'HTML/CSS', 'APIs', 'Genearative AI', 'UI/UX Design'],
       githubLink: 'https://github.com/Jha-rishikesh/Dsa-Dev',
-      liveLink: '#'
+      liveLink: 'https://microsoftedge.microsoft.com/addons/detail/dsa-dev-usecase/jbmmfkfpfnhhpnpaimgncfpmdbkhojpg?hl=en-US'
     }
   ];
 
